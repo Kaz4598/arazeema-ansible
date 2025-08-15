@@ -1,0 +1,15 @@
+---
+- name: Arazeema App Application
+  hosts: webserver
+  tasks:
+    - name: install apache httpd
+      yum:
+       name: httpd
+       state: latest
+    - name: start and Eneble httpd
+      service:
+        name: httpd
+        state: started
+        enabled: true
+    - name: copy index html
+      command: aws s3 cp s3://lam-kk-demo/index.html /var/www/html

@@ -1,0 +1,467 @@
+2025-08-14 12:46:30,637 p=23736 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped",
+            "webserver"
+        ]
+    },
+    "webserver": {
+        "hosts": [
+            "18.175.152.248"
+        ]
+    }
+}
+2025-08-14 12:58:07,214 p=24106 u=igbalaye n=ansible | @all:
+  |--@ungrouped:
+  |--@webserver:
+  |  |--18.175.152.248
+2025-08-14 13:05:22,648 p=24401 u=igbalaye n=ansible | [WARNING]: Platform linux on host 18.175.152.248 is using the discovered Python interpreter at
+/usr/bin/python3.9, but future installation of another Python interpreter could change the meaning
+of that path. See https://docs.ansible.com/ansible-
+core/2.16/reference_appendices/interpreter_discovery.html for more information.
+
+2025-08-14 13:05:22,650 p=24401 u=igbalaye n=ansible | 18.175.152.248 | SUCCESS => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python3.9"
+    },
+    "changed": false,
+    "ping": "pong"
+}
+2025-08-14 13:50:49,492 p=25572 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+auto plugin: Failed to import the required Python library (botocore and boto3) on Igbalaye's Python
+/usr/bin/python3. Please read the module documentation and install it in the appropriate location.
+If the required library is installed, but Ansible is using the wrong Python interpreter, please
+consult the documentation on ansible_python_interpreter
+
+2025-08-14 13:50:49,494 p=25572 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+yaml plugin: Plugin configuration YAML file, not YAML inventory
+
+2025-08-14 13:50:49,494 p=25572 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+ini plugin: Invalid host pattern 'plugin:' supplied, ending in ':' is not allowed, this character
+is reserved to provide a port.
+
+2025-08-14 13:50:49,494 p=25572 u=igbalaye n=ansible | [WARNING]: Unable to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml as an
+inventory source
+
+2025-08-14 13:50:49,494 p=25572 u=igbalaye n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-14 13:50:49,501 p=25572 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped"
+        ]
+    }
+}
+2025-08-14 13:57:44,572 p=25801 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+auto plugin: Failed to import the required Python library (botocore and boto3) on Igbalaye's Python
+/usr/bin/python3. Please read the module documentation and install it in the appropriate location.
+If the required library is installed, but Ansible is using the wrong Python interpreter, please
+consult the documentation on ansible_python_interpreter
+
+2025-08-14 13:57:44,573 p=25801 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+yaml plugin: Plugin configuration YAML file, not YAML inventory
+
+2025-08-14 13:57:44,574 p=25801 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+ini plugin: Invalid host pattern 'plugin:' supplied, ending in ':' is not allowed, this character
+is reserved to provide a port.
+
+2025-08-14 13:57:44,574 p=25801 u=igbalaye n=ansible | [WARNING]: Unable to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml as an
+inventory source
+
+2025-08-14 13:57:44,574 p=25801 u=igbalaye n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-14 13:57:44,580 p=25801 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped"
+        ]
+    }
+}
+2025-08-14 13:59:11,759 p=25887 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+auto plugin: Failed to import the required Python library (botocore and boto3) on Igbalaye's Python
+/usr/bin/python3. Please read the module documentation and install it in the appropriate location.
+If the required library is installed, but Ansible is using the wrong Python interpreter, please
+consult the documentation on ansible_python_interpreter
+
+2025-08-14 13:59:11,760 p=25887 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+yaml plugin: Plugin configuration YAML file, not YAML inventory
+
+2025-08-14 13:59:11,760 p=25887 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+ini plugin: /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml:1: Expected key=value
+host variable assignment, got: :
+
+2025-08-14 13:59:11,760 p=25887 u=igbalaye n=ansible | [WARNING]: Unable to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml as an
+inventory source
+
+2025-08-14 13:59:11,761 p=25887 u=igbalaye n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-14 13:59:11,765 p=25887 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped"
+        ]
+    }
+}
+2025-08-14 14:00:01,821 p=25963 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+auto plugin: Failed to import the required Python library (botocore and boto3) on Igbalaye's Python
+/usr/bin/python3. Please read the module documentation and install it in the appropriate location.
+If the required library is installed, but Ansible is using the wrong Python interpreter, please
+consult the documentation on ansible_python_interpreter
+
+2025-08-14 14:00:01,821 p=25963 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+yaml plugin: Plugin configuration YAML file, not YAML inventory
+
+2025-08-14 14:00:01,822 p=25963 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+ini plugin: Invalid host pattern 'plugin:' supplied, ending in ':' is not allowed, this character
+is reserved to provide a port.
+
+2025-08-14 14:00:01,822 p=25963 u=igbalaye n=ansible | [WARNING]: Unable to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml as an
+inventory source
+
+2025-08-14 14:00:01,822 p=25963 u=igbalaye n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-14 14:00:01,826 p=25963 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped"
+        ]
+    }
+}
+2025-08-14 14:11:14,394 p=26310 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+auto plugin: Failed to import the required Python library (botocore and boto3) on Igbalaye's Python
+/usr/bin/python3. Please read the module documentation and install it in the appropriate location.
+If the required library is installed, but Ansible is using the wrong Python interpreter, please
+consult the documentation on ansible_python_interpreter
+
+2025-08-14 14:11:14,396 p=26310 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+yaml plugin: Plugin configuration YAML file, not YAML inventory
+
+2025-08-14 14:11:14,396 p=26310 u=igbalaye n=ansible | [WARNING]:  * Failed to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml with
+ini plugin: Invalid host pattern 'plugin:' supplied, ending in ':' is not allowed, this character
+is reserved to provide a port.
+
+2025-08-14 14:11:14,397 p=26310 u=igbalaye n=ansible | [WARNING]: Unable to parse /home/igbalaye/arazeema-projects/arazeema-ansible/aws_ec2.yml as an
+inventory source
+
+2025-08-14 14:11:14,397 p=26310 u=igbalaye n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-14 14:11:14,402 p=26310 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped"
+        ]
+    }
+}
+2025-08-14 17:26:10,733 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:12,017 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:13,284 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:14,256 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:14,780 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:15,441 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:16,064 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:17,542 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:19,179 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:20,780 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:23,617 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:24,899 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:26,060 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:27,715 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:28,237 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:27,193 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:28,235 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:29,403 p=33255 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 17:26:30,708 p=33255 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {
+            "ec2-18-175-152-248.eu-west-2.compute.amazonaws.com": {
+                "ami_launch_index": 0,
+                "architecture": "x86_64",
+                "block_device_mappings": [
+                    {
+                        "device_name": "/dev/xvda",
+                        "ebs": {
+                            "attach_time": "2025-08-14T08:54:43+00:00",
+                            "delete_on_termination": true,
+                            "status": "attached",
+                            "volume_id": "vol-018d5b8bea6e9d9a4"
+                        }
+                    }
+                ],
+                "boot_mode": "uefi-preferred",
+                "capacity_reservation_specification": {
+                    "capacity_reservation_preference": "open"
+                },
+                "client_token": "terraform-20250814085434996600000004",
+                "cpu_options": {
+                    "core_count": 1,
+                    "threads_per_core": 1
+                },
+                "current_instance_boot_mode": "legacy-bios",
+                "ebs_optimized": false,
+                "ena_support": true,
+                "enclave_options": {
+                    "enabled": false
+                },
+                "hibernation_options": {
+                    "configured": false
+                },
+                "hypervisor": "xen",
+                "iam_instance_profile": {
+                    "arn": "arn:aws:iam::045483032073:instance-profile/arazeemas-app-instance-profile",
+                    "id": "AIPAQVFX77YERIQWVHCUV"
+                },
+                "image_id": "ami-0841b1152f02fa85e",
+                "instance_id": "i-01f3b2b8225680f6e",
+                "instance_type": "t2.micro",
+                "key_name": "skotts-key",
+                "launch_time": "2025-08-14T08:54:42+00:00",
+                "maintenance_options": {
+                    "auto_recovery": "default"
+                },
+                "metadata_options": {
+                    "http_endpoint": "enabled",
+                    "http_protocol_ipv6": "disabled",
+                    "http_put_response_hop_limit": 2,
+                    "http_tokens": "required",
+                    "instance_metadata_tags": "disabled",
+                    "state": "applied"
+                },
+                "monitoring": {
+                    "state": "disabled"
+                },
+                "network_interfaces": [
+                    {
+                        "association": {
+                            "ip_owner_id": "amazon",
+                            "public_dns_name": "ec2-18-175-152-248.eu-west-2.compute.amazonaws.com",
+                            "public_ip": "18.175.152.248"
+                        },
+                        "attachment": {
+                            "attach_time": "2025-08-14T08:54:42+00:00",
+                            "attachment_id": "eni-attach-0ef6f6148f1e5f5d1",
+                            "delete_on_termination": true,
+                            "device_index": 0,
+                            "network_card_index": 0,
+                            "status": "attached"
+                        },
+                        "description": "",
+                        "groups": [
+                            {
+                                "group_id": "sg-032cf3fc53c256e03",
+                                "group_name": "arazeemas-app"
+                            }
+                        ],
+                        "interface_type": "interface",
+                        "ipv6_addresses": [],
+                        "mac_address": "0a:18:f0:4e:b0:03",
+                        "network_interface_id": "eni-0da5dc41adf5900c1",
+                        "owner_id": "045483032073",
+                        "private_dns_name": "ip-172-31-41-33.eu-west-2.compute.internal",
+                        "private_ip_address": "172.31.41.33",
+                        "private_ip_addresses": [
+                            {
+                                "association": {
+                                    "ip_owner_id": "amazon",
+                                    "public_dns_name": "ec2-18-175-152-248.eu-west-2.compute.amazonaws.com",
+                                    "public_ip": "18.175.152.248"
+                                },
+                                "primary": true,
+                                "private_dns_name": "ip-172-31-41-33.eu-west-2.compute.internal",
+                                "private_ip_address": "172.31.41.33"
+                            }
+                        ],
+                        "source_dest_check": true,
+                        "status": "in-use",
+                        "subnet_id": "subnet-0d2275bfb4d23b8cc",
+                        "vpc_id": "vpc-08dfb3b1ef2abb0d6"
+                    }
+                ],
+                "owner_id": "045483032073",
+                "placement": {
+                    "availability_zone": "eu-west-2b",
+                    "group_name": "",
+                    "region": "eu-west-2",
+                    "tenancy": "default"
+                },
+                "platform_details": "Linux/UNIX",
+                "private_dns_name": "ip-172-31-41-33.eu-west-2.compute.internal",
+                "private_dns_name_options": {
+                    "enable_resource_name_dns_a_record": false,
+                    "enable_resource_name_dns_aaaa_record": false,
+                    "hostname_type": "ip-name"
+                },
+                "private_ip_address": "172.31.41.33",
+                "product_codes": [],
+                "public_dns_name": "ec2-18-175-152-248.eu-west-2.compute.amazonaws.com",
+                "public_ip_address": "18.175.152.248",
+                "requester_id": "",
+                "reservation_id": "r-06b18763af5169687",
+                "root_device_name": "/dev/xvda",
+                "root_device_type": "ebs",
+                "security_groups": [
+                    {
+                        "group_id": "sg-032cf3fc53c256e03",
+                        "group_name": "arazeemas-app"
+                    }
+                ],
+                "source_dest_check": true,
+                "state": {
+                    "code": 16,
+                    "name": "running"
+                },
+                "state_transition_reason": "",
+                "subnet_id": "subnet-0d2275bfb4d23b8cc",
+                "tags": {
+                    "Name": "arazeemas-app-dev"
+                },
+                "usage_operation": "RunInstances",
+                "usage_operation_update_time": "2025-08-14T08:54:42+00:00",
+                "virtualization_type": "hvm",
+                "vpc_id": "vpc-08dfb3b1ef2abb0d6"
+            }
+        }
+    },
+    "all": {
+        "children": [
+            "ungrouped",
+            "aws_ec2",
+            "webserver"
+        ]
+    },
+    "aws_ec2": {
+        "hosts": [
+            "ec2-18-175-152-248.eu-west-2.compute.amazonaws.com"
+        ]
+    },
+    "webserver": {
+        "hosts": [
+            "ec2-18-175-152-248.eu-west-2.compute.amazonaws.com"
+        ]
+    }
+}
+2025-08-14 18:27:29,829 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:30,749 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:30,512 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:31,152 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:31,675 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:32,311 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:32,790 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:34,449 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:36,393 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:38,067 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:41,216 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:42,492 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:43,610 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:45,412 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:45,917 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:46,890 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:47,802 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:48,847 p=34135 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:27:49,953 p=34135 u=igbalaye n=ansible | @all:
+  |--@ungrouped:
+  |--@aws_ec2:
+  |  |--ec2-18-175-152-248.eu-west-2.compute.amazonaws.com
+  |--@webserver:
+  |  |--ec2-18-175-152-248.eu-west-2.compute.amazonaws.com
+2025-08-14 18:35:22,700 p=34458 u=igbalaye n=ansible | [WARNING]: Platform linux on host 18.175.152.248 is using the discovered Python interpreter at
+/usr/bin/python3.9, but future installation of another Python interpreter could change the meaning
+of that path. See https://docs.ansible.com/ansible-
+core/2.16/reference_appendices/interpreter_discovery.html for more information.
+
+2025-08-14 18:35:22,702 p=34458 u=igbalaye n=ansible | 18.175.152.248 | SUCCESS => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python3.9"
+    },
+    "changed": false,
+    "ping": "pong"
+}
+2025-08-14 18:46:19,776 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:20,819 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:22,120 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:22,642 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:23,182 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:23,815 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:24,294 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:25,829 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:27,354 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:29,251 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:30,664 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:32,080 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:33,360 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:35,017 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:35,467 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:36,283 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:37,315 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:38,438 p=34765 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:46:40,727 p=34765 u=igbalaye n=ansible | playbook: playbook.yml
+2025-08-14 18:48:06,728 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:07,388 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:07,277 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:07,913 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:08,402 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:09,012 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:09,622 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:11,072 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:12,605 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:14,373 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:15,843 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:17,295 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:18,511 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:20,219 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:20,666 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:21,536 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:22,340 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:23,475 p=35017 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:25,742 p=35017 u=igbalaye n=ansible | playbook: playbook.yml
+2025-08-14 18:48:26,974 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:27,366 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:28,518 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:29,140 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:29,612 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:30,067 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:30,514 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:32,501 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:34,171 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:35,683 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:37,293 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:38,726 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:38,483 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:40,037 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:40,490 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:41,367 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:42,426 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:43,680 p=35075 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-14 18:48:48,563 p=35075 u=igbalaye n=ansible | PLAY [Arazeema App Application] ********************************************************************
+2025-08-14 18:48:48,614 p=35075 u=igbalaye n=ansible | TASK [Gathering Facts] *****************************************************************************
+2025-08-14 18:48:52,735 p=35075 u=igbalaye n=ansible | [WARNING]: Platform linux on host ec2-18-175-152-248.eu-west-2.compute.amazonaws.com is using the
+discovered Python interpreter at /usr/bin/python3.9, but future installation of another Python
+interpreter could change the meaning of that path. See https://docs.ansible.com/ansible-
+core/2.16/reference_appendices/interpreter_discovery.html for more information.
+
+2025-08-14 18:48:52,735 p=35075 u=igbalaye n=ansible | ok: [ec2-18-175-152-248.eu-west-2.compute.amazonaws.com]
+2025-08-14 18:48:52,770 p=35075 u=igbalaye n=ansible | TASK [install apache httpd] ************************************************************************
+2025-08-14 18:48:54,889 p=35075 u=igbalaye n=ansible | ok: [ec2-18-175-152-248.eu-west-2.compute.amazonaws.com]
+2025-08-14 18:48:54,902 p=35075 u=igbalaye n=ansible | TASK [start and Eneble httpd] **********************************************************************
+2025-08-14 18:48:56,721 p=35075 u=igbalaye n=ansible | ok: [ec2-18-175-152-248.eu-west-2.compute.amazonaws.com]
+2025-08-14 18:48:56,745 p=35075 u=igbalaye n=ansible | TASK [copy index html] *****************************************************************************
+2025-08-14 18:48:58,795 p=35075 u=igbalaye n=ansible | changed: [ec2-18-175-152-248.eu-west-2.compute.amazonaws.com]
+2025-08-14 18:48:58,878 p=35075 u=igbalaye n=ansible | PLAY RECAP *****************************************************************************************
+2025-08-14 18:48:58,879 p=35075 u=igbalaye n=ansible | ec2-18-175-152-248.eu-west-2.compute.amazonaws.com : ok=4    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
