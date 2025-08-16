@@ -465,3 +465,125 @@ core/2.16/reference_appendices/interpreter_discovery.html for more information.
 2025-08-14 18:48:58,795 p=35075 u=igbalaye n=ansible | changed: [ec2-18-175-152-248.eu-west-2.compute.amazonaws.com]
 2025-08-14 18:48:58,878 p=35075 u=igbalaye n=ansible | PLAY RECAP *****************************************************************************************
 2025-08-14 18:48:58,879 p=35075 u=igbalaye n=ansible | ec2-18-175-152-248.eu-west-2.compute.amazonaws.com : ok=4    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-16 16:11:36,688 p=39011 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped",
+            "webserver"
+        ]
+    },
+    "webserver": {
+        "hosts": [
+            "18.175.152.248"
+        ]
+    }
+}
+2025-08-16 16:15:23,671 p=39356 u=igbalaye n=ansible | 18.175.152.248 | UNREACHABLE! => {
+    "changed": false,
+    "msg": "Failed to connect to the host via ssh: ssh: connect to host 18.175.152.248 port 22: Connection timed out",
+    "unreachable": true
+}
+2025-08-16 16:21:36,978 p=40108 u=igbalaye n=ansible | {
+    "_meta": {
+        "hostvars": {}
+    },
+    "all": {
+        "children": [
+            "ungrouped",
+            "webserver"
+        ]
+    },
+    "webserver": {
+        "hosts": [
+            "18.132.52.66"
+        ]
+    }
+}
+2025-08-16 16:22:07,361 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:08,997 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:10,016 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:10,582 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:11,144 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:11,711 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:12,139 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:13,688 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:16,415 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:17,718 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:17,003 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:18,296 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:19,444 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:21,021 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:21,453 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:22,248 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:23,123 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:24,097 p=40261 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:22:29,983 p=40261 u=igbalaye n=ansible | [WARNING]: Platform linux on host ec2-18-132-52-66.eu-west-2.compute.amazonaws.com is
+using the discovered Python interpreter at /usr/bin/python3.9, but future installation
+of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.16/reference_appendices/interpreter_discovery.html for more information.
+
+2025-08-16 16:22:29,990 p=40261 u=igbalaye n=ansible | ec2-18-132-52-66.eu-west-2.compute.amazonaws.com | SUCCESS => {
+    "ansible_facts": {
+        "discovered_interpreter_python": "/usr/bin/python3.9"
+    },
+    "changed": false,
+    "ping": "pong"
+}
+2025-08-16 16:23:21,230 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:22,716 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:23,812 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:24,625 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:25,093 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:25,575 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:25,974 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:27,392 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:28,942 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:30,413 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:31,692 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:32,919 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:34,026 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:35,593 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:36,029 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:36,838 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:37,705 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:38,820 p=40447 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:23:43,151 p=40447 u=igbalaye n=ansible | playbook: playbook.yml
+2025-08-16 16:24:17,769 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:18,490 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:17,280 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:17,807 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:18,214 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:18,699 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:19,132 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:20,528 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:21,952 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:23,239 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:24,709 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:25,955 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:27,025 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:28,583 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:29,341 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:30,967 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:31,719 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:32,801 p=40617 u=igbalaye n=botocore.credentials | Found credentials in shared credentials file: ~/.aws/credentials
+2025-08-16 16:24:34,773 p=40617 u=igbalaye n=ansible | PLAY [Arazeema App Application] *********************************************************
+2025-08-16 16:24:34,798 p=40617 u=igbalaye n=ansible | TASK [Gathering Facts] ******************************************************************
+2025-08-16 16:24:38,246 p=40617 u=igbalaye n=ansible | [WARNING]: Platform linux on host ec2-18-132-52-66.eu-west-2.compute.amazonaws.com is
+using the discovered Python interpreter at /usr/bin/python3.9, but future installation
+of another Python interpreter could change the meaning of that path. See
+https://docs.ansible.com/ansible-
+core/2.16/reference_appendices/interpreter_discovery.html for more information.
+
+2025-08-16 16:24:38,247 p=40617 u=igbalaye n=ansible | ok: [ec2-18-132-52-66.eu-west-2.compute.amazonaws.com]
+2025-08-16 16:24:38,326 p=40617 u=igbalaye n=ansible | TASK [install apache httpd] *************************************************************
+2025-08-16 16:24:40,465 p=40617 u=igbalaye n=ansible | ok: [ec2-18-132-52-66.eu-west-2.compute.amazonaws.com]
+2025-08-16 16:24:40,473 p=40617 u=igbalaye n=ansible | TASK [start and Eneble httpd] ***********************************************************
+2025-08-16 16:24:42,015 p=40617 u=igbalaye n=ansible | ok: [ec2-18-132-52-66.eu-west-2.compute.amazonaws.com]
+2025-08-16 16:24:42,021 p=40617 u=igbalaye n=ansible | TASK [copy index html] ******************************************************************
+2025-08-16 16:24:43,918 p=40617 u=igbalaye n=ansible | changed: [ec2-18-132-52-66.eu-west-2.compute.amazonaws.com]
+2025-08-16 16:24:43,979 p=40617 u=igbalaye n=ansible | PLAY RECAP ******************************************************************************
+2025-08-16 16:24:43,981 p=40617 u=igbalaye n=ansible | ec2-18-132-52-66.eu-west-2.compute.amazonaws.com : ok=4    changed=1    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
